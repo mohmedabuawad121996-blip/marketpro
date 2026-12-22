@@ -1,0 +1,4 @@
+name: Update version.txt
+on: {release: {types: [published]}}
+permissions: {contents: write, pages: write}
+jobs: {u: {runs-on: ubuntu-latest, steps: [{uses: actions/checkout@v4, with: {ref: main}}, {env: {TAG: "${{ github.event.release.tag_name }}", BODY: "${{ github.event.release.body }}", REPO: "${{ github.repository }}", GH_TOKEN: "${{ github.token }}"}, run: "V=${TAG#v}; BODY=${BODY//$'\\r'/}; printf '%s\\n%s\\n%s\\n' \"$V\" \"https://github.com/$REPO/releases/download/$TAG/MarketPro-Setup-$V.zip\" \"$BODY\" > version.txt; git config user.name github-actions; git config user.email actions@github.com; git add version.txt; git commit -m \"version $V\"; git push; gh api -X POST repos/$REPO/pages/builds || true"}]}}
