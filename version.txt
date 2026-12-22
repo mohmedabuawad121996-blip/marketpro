@@ -1,5 +1,3 @@
-5.17
-https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/5.17/MarketPro-Setup-5.17.zip
-تغيير رقم الدعم في حول البرنامج.
-إخفاء نقاط الولاء افتراضياً (تفعيلها من الإعدادات).
-إعادة البرنامج لصفر وتفعيل نظام الورديات من الإعدادات.
+5.19
+https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v5.19/MarketPro-Setup-5.19.zip
+
