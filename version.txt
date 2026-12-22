@@ -1,0 +1,4 @@
+5.16
+https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v5.16/MarketPro-Setup-5.16.zip
+إعادة البرنامج لصفر من الإعدادات.
+تفعيل/إيقاف نظام الورديات من الإعدادات العامة.
