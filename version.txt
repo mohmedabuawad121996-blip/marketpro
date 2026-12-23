@@ -1,3 +1,3 @@
-5.65
-https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v5.65/MarketPro-Setup-5.65.zip
+5.66
+https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v5.66/MarketPro-Setup-5.66.zip
 
