@@ -1,3 +1,3 @@
-6.21
-https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v6.21/MarketPro-Setup-6.21.zip
+6.22
+https://github.com/mohmedabuawad121996-blip/marketpro/releases/download/v6.22/MarketPro-Setup-6.22.zip
 
